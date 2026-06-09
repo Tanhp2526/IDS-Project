@@ -1,0 +1,30 @@
+# Data (too large for GitHub)
+data/raw/
+data/processed/
+
+# Model (too large for GitHub)
+model/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# School project files (keep local only)
+*.pptx
+*.pdf
+pptx_content.txt
+chuong2_noi_dung*.md
+de_cuong_bai_tap_lon.md
+loi_thuyet_trinh_chuong2.md
+huong_dan_mib_browser.md
